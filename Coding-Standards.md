@@ -10,6 +10,7 @@
   * Camelcase
 * Klassen
   * starten mit Tag CAL
+* Bei unklarer Schreibweise amerikanische Schreibweise nutzen
 
 ### 
 * Uniform Access (wir benutzen immer `self`)
