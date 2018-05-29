@@ -1,4 +1,11 @@
 ### Formatierung
+`methodName
+
+    | var |
+
+    expr1.
+    expr2`
+
 * Nicht mehr als 7 Zeilen je Methode
 * bei Blöcken Klammern in gleicher Zeile
 * _Leerzeichen nach Rückgabeoperator `^`_
