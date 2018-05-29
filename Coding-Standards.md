@@ -15,3 +15,6 @@
 
 ### 
 * Uniform Access (wir benutzen immer `self`)
+
+### Tests
+* setUp und tearDown benutzen
