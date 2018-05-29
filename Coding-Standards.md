@@ -1,11 +1,12 @@
 ### Formatierung
-`
-methodName
 
-    | var |
+    methodName
 
-    expr1.
-    expr2`
+        | var |
+
+        expr1.
+        expr2.
+        ^ expr3
 
 * Nicht mehr als 7 Zeilen je Methode
 * bei Blöcken Klammern in gleicher Zeile
