@@ -1,0 +1,1 @@
+PublicCalDAVClient new fetchEventDataFrom: 'https://owncloud.hpi.de/remote.php/dav/public-calendars/VS7VVDENJD5QWAVQ?export'
