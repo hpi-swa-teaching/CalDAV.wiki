@@ -1,6 +1,7 @@
-# Pair Programming
-# Planning Game (Planning Poker)
-# Coding Standards
-# Spike Solution
-# Simple Design
-## Continuous Integration
+* Pair Programming
+* Planning Game (Planning Poker)
+* Coding Standards
+* Weekly Standup-Meeting
+* _Test first_
+* _Continuous Integration_
+* _Spike Solution_
