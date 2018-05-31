@@ -13,3 +13,5 @@
   * Können Zeiten nicht einschätzen --> Template erstellen zur Zeitmessung
   * Template muss für alles benutzt werden!
 * Tests werden vernachlässigt, da oftmals keine Zeit
+* Telegram als Kanal, den alle Lesen müssen
+* Canban Board für die Übersicht vor und nach dem Programmieren
