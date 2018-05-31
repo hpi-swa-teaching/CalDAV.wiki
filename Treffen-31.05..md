@@ -9,3 +9,7 @@
 * Pair programming
   * Beifahrer z.T. nicht ausgelastet --> Dokumentieren wenn nicht ausgelastet, alle 15 Minuten wechseln
   * Fahrer vernachlässigt Beifahrer --> Pair programming Checklist
+* Planning Poker
+  * Können Zeiten nicht einschätzen --> Template erstellen zur Zeitmessung
+  * Template muss für alles benutzt werden!
+* Tests werden vernachlässigt, da oftmals keine Zeit
