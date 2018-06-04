@@ -15,7 +15,7 @@
 * Möglichst nicht mehr als 7 Zeilen je Methode
 * bei Blöcken Klammern in gleicher Zeile
 * Leerzeichen nach Rückgabeoperator `^`
-* Getter und Setter bleiben wie automatisch generiert
+* Getter und Setter bleiben wie automatisch generiert (also ohne Leerzeilen)
 
 ### Namingconventions
 * Variablen
