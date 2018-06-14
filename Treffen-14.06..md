@@ -1,4 +1,4 @@
-== Retrospektive ==
+##  Retrospektive
 * D: Standup-Meetings müssen informativer werden - mehr das erzählen, was für andere interessant sein könnte, nicht das, was man gemacht hat
 * J: neues Spalte in Canban-Board eingeführt (Done this week)
   * D: Verschieben in Done erst beim Mergen auf Master
