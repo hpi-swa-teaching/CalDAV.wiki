@@ -28,6 +28,7 @@
 * Klassen
   * starten mit Tag CAL
 * Bei unklarheiten amerikanische Schreibweise nutzen
+* Keine Abkürzungen nutzen
 
 ### 
 * Uniform Access (wir benutzen immer `self`)
